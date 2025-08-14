@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual envs / IDE
+.venv/
+venv/
+.idea/
+.vscode/
+analytics/
+photos/
+
+# Env files
+.env
+.env.*
+
+# Databases & artifacts
+*.db
+*.sqlite3
+reports.db
+
+# OS
+.DS_Store
+Thumbs.db
+
+main(rezerv).py
+1.py
+BirthdayCCI.zip
